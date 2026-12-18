@@ -1,0 +1,38 @@
+# USUARIOS ------------------------------------------------------------#
+
+INSERT INTO usuarios (id,username,email,pass,rol,dinero,xp) VALUES (1,'Elvira','elvira@gmail.com','1234','usuario',500,250);
+
+# JARDIN -------------------------------------------------------------#
+
+INSERT INTO jardines (id,usuario_id,nombre) VALUES (1,1,"Jardín de Elvira");
+
+# PLANTAS ---------------------------------------------------------------#
+
+INSERT INTO plantas
+(id, nombre, descripcion, crecimiento_img, adulto_img, muerto_img, precio, recompensa)
+VALUES
+(1, 'Fresa', 'fresas', NULL, NULL, NULL, 120, 40),
+(2, 'Tulipán', 'tulipan.', NULL, NULL, NULL, 120, 35),
+(3, 'Girasol', 'girasol', NULL, NULL, NULL, 150, 50),
+(4, 'Lavanda', 'lavanda', NULL, NULL, NULL, 100, 30);
+
+# INVENTARIO ---------------------------------------------------------------#
+
+INSERT INTO inventario
+(id, usuario_id, planta_id, cantidad)
+VALUES
+(1, 1, 1, 12),
+(2, 1, 2, 8),
+(3, 1, 3, 4),
+(4, 1, 4, 6);
+
+# PLANTAS DEL JARDIN -------------------------------------------------#
+
+INSERT INTO jardines_plantas
+(id, jardin_id, planta_id, posicion, fecha_plantacion, fecha_ultimo_riego)
+VALUES
+(1, 1, 1, 1, NOW(), NOW()),
+(2, 1, 2, 2, NOW(), NOW()),
+(3, 1, 3, 3, NOW(), NOW()),
+(4, 1, 4, 4, NOW(), NOW()),
+(5, 1, 1, 5, NOW(), NOW());

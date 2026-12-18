@@ -1,0 +1,46 @@
+@media (max-width: 1250px) {
+
+    /*MENU LATERAL*/
+    /*Cambio el menu lateral para que sea solo los botones y las imagenes*/
+    .menu-lateral {
+        width: auto;
+        height: auto;
+        padding: 0;
+        left: 5%;
+        background-image: none;
+    }
+
+    .botones-laterales button {
+        background-image: url("../assets/imgs/botones/peqFondo.png");
+        width: 13vh;
+        height: 13vh;
+
+        display: flex;
+        justify-content: center;
+    }
+
+    .botones-laterales p {
+        display: none;
+    }
+
+    .botones-laterales img {
+        width: 80%;
+        height: 80%;
+    }
+
+    /*BOTONES INFERIORES*/
+
+    .botones-inferiores img {
+        display: none;
+    }
+
+    .botones-inferiores {
+        left: 44%;
+        bottom: 4%;
+        width: 60%;
+    }
+
+    .botones-inferiores p {
+        font-size: 3vh;
+    }
+}
